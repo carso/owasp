@@ -1,0 +1,16 @@
+# Keep the Docker build context minimal: stage 1 only needs package manifests,
+# tsconfig, electron/ipc/exporter.ts and src/.
+node_modules
+dist
+dist-cli
+dist-electron
+samples
+tests
+verify-report.*
+.git
+.gitignore
+*.md
+electron/main.ts
+electron/preload.ts
+electron/ipc/scan.ts
+src/renderer

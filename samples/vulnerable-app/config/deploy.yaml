@@ -1,0 +1,18 @@
+# Intentionally insecure Kubernetes manifest - A02 fixtures for scanner verification.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: legacy-web
+spec:
+  template:
+    spec:
+      containers:
+        - name: app
+          image: registry.example.com/legacy-web:latest
+          securityContext:
+            privileged: true
+            runAsUser: 0
+            allowPrivilegeEscalation: true
+          capabilities:
+            add:
+              - SYS_ADMIN

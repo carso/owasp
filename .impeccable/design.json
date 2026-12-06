@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T09:40:00Z",
+  "title": "Design System: OWASP Top 10 (2025) Security Scanner",
+  "extensions": {
+    "colorMeta": {
+      "signal-cyan": {
+        "role": "primary",
+        "displayName": "Signal Cyan",
+        "canonical": "#45c8f5",
+        "tonalRamp": ["#04202f", "#07364d", "#0a5375", "#117398", "#1aa2d8", "#45c8f5", "#7dd8f7", "#b8e6fb"]
+      },
+      "signal-deep": { "role": "primary", "displayName": "Signal Deep", "canonical": "#1aa2d8" },
+      "signal-bright": { "role": "primary", "displayName": "Signal Bright", "canonical": "#63d4fa" },
+      "ink-on-signal": { "role": "primary", "displayName": "Ink On Signal", "canonical": "#04141f" },
+      "midnight": {
+        "role": "neutral",
+        "displayName": "Midnight",
+        "canonical": "#0b1220",
+        "tonalRamp": ["#04080f", "#060d18", "#091020", "#0b1220", "#0d1626", "#111b2c", "#17233a", "#1d2c46"]
+      },
+      "console": { "role": "neutral", "displayName": "Console", "canonical": "#111b2c" },
+      "raised": { "role": "neutral", "displayName": "Raised", "canonical": "#17233a" },
+      "recessed": { "role": "neutral", "displayName": "Recessed", "canonical": "#0d1626" },
+      "ink-well": { "role": "neutral", "displayName": "Ink Well", "canonical": "#091020" },
+      "hover-step": { "role": "neutral", "displayName": "Hover Step", "canonical": "#1d2c46" },
+      "cold-white": {
+        "role": "neutral",
+        "displayName": "Cold White",
+        "canonical": "#e9eff9",
+        "tonalRamp": ["#1a2231", "#33405a", "#4d5f80", "#64789a", "#8ba0c0", "#b8c6dd", "#e9eff9", "#f4f9ff"]
+      },
+      "frost": { "role": "neutral", "displayName": "Frost", "canonical": "#b8c6dd" },
+      "steel-mist": { "role": "neutral", "displayName": "Steel Mist", "canonical": "#8ba0c0" },
+      "dim-steel": { "role": "neutral", "displayName": "Dim Steel", "canonical": "#64789a" },
+      "slate-seam": { "role": "neutral", "displayName": "Slate Seam", "canonical": "#223148" },
+      "raised-seam": { "role": "neutral", "displayName": "Raised Seam", "canonical": "#33496a" },
+      "ember": {
+        "role": "accent",
+        "displayName": "Ember (Critical)",
+        "canonical": "#ef4a52",
+        "tonalRamp": ["#1c0509", "#38101a", "#521620", "#6d2130", "#b3333c", "#ef4a52", "#ff9ba1", "#ffc4c7"]
+      },
+      "ember-text": { "role": "accent", "displayName": "Ember Text", "canonical": "#ff9ba1" },
+      "ember-tint": { "role": "accent", "displayName": "Ember Tint", "canonical": "#38101a" },
+      "blaze": {
+        "role": "accent",
+        "displayName": "Blaze (High)",
+        "canonical": "#f97a2a",
+        "tonalRamp": ["#1c0d04", "#381d0d", "#52300f", "#6d3c1c", "#c05e1c", "#f97a2a", "#ffb57e", "#ffd0ae"]
+      },
+      "blaze-text": { "role": "accent", "displayName": "Blaze Text", "canonical": "#ffb57e" },
+      "blaze-tint": { "role": "accent", "displayName": "Blaze Tint", "canonical": "#381d0d" },
+      "amber": {
+        "role": "accent",
+        "displayName": "Amber (Medium)",
+        "canonical": "#e3b341",
+        "tonalRamp": ["#1a1405", "#322711", "#4a3816", "#5f4d1f", "#a8842e", "#e3b341", "#f5d67f", "#f7df9e"]
+      },
+      "amber-text": { "role": "accent", "displayName": "Amber Text", "canonical": "#f5d67f" },
+      "amber-tint": { "role": "accent", "displayName": "Amber Tint", "canonical": "#322711" },
+      "cool-blue": {
+        "role": "accent",
+        "displayName": "Cool Blue (Low)",
+        "canonical": "#5b8fd0",
+        "tonalRamp": ["#0a1524", "#12233a", "#1c3557", "#2a4a70", "#3f6aa8", "#5b8fd0", "#a9c8ef", "#dbe6f7"]
+      },
+      "cool-blue-text": { "role": "accent", "displayName": "Cool Blue Text", "canonical": "#a9c8ef" },
+      "cool-blue-tint": { "role": "accent", "displayName": "Cool Blue Tint", "canonical": "#12233a" },
+      "verify-green": {
+        "role": "secondary",
+        "displayName": "Verify Green",
+        "canonical": "#3ecf8e",
+        "tonalRamp": ["#06180f", "#0d2a1c", "#14432c", "#1c5f3d", "#2a9c63", "#3ecf8e", "#9be9c3", "#cdf6e2"]
+      },
+      "fault-red": {
+        "role": "secondary",
+        "displayName": "Fault Red",
+        "canonical": "#f2565d",
+        "tonalRamp": ["#1e0608", "#55131a", "#6f1b22", "#7d2530", "#93303c", "#f2565d", "#ffb0b4", "#ffd0d3"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The finding total in the dashboard summary strip. One instance per screen." },
+      "headline": { "displayName": "Headline", "purpose": "Empty-state invitation and the finding title inside the drawer." },
+      "title": { "displayName": "Title", "purpose": "Product name in the app header." },
+      "body": { "displayName": "Body", "purpose": "Table cells, descriptions, prose. Capped at 78–88ch." },
+      "label": { "displayName": "Label", "purpose": "Panel titles, field labels, table headers, export label. The only uppercase tracking in the system." },
+      "mono": { "displayName": "Mono / Evidence", "purpose": "Rule ids, CWEs, paths, line numbers, snippets, progress filename." }
+    },
+    "shadows": [
+      { "name": "ambient", "value": "0 1px 2px rgba(3, 8, 18, 0.5)", "purpose": "Resting lift on buttons and panels; mostly prevents edge-flicker on hover." },
+      { "name": "raised", "value": "0 8px 24px -10px rgba(3, 8, 18, 0.7)", "purpose": "Hover on controls that momentarily sit higher." },
+      { "name": "floating", "value": "0 28px 70px -24px rgba(3, 8, 18, 0.85)", "purpose": "The drawer only. Nothing at rest earns this." },
+      { "name": "top-light", "value": "inset 0 1px 0 rgba(190, 215, 245, 0.05)", "purpose": "Paired with ambient on every panel so the top edge catches the room light." },
+      { "name": "signal-underglow", "value": "0 6px 20px -8px rgba(69, 200, 245, 0.55)", "purpose": "The only coloured shadow: hover on the primary action. Token: --shadow-glow." },
+      { "name": "neutral-ring", "value": "0 0 0 3px rgba(255, 255, 255, 0.04)", "purpose": "Hairline halo around a severity dot so a dark meter stays readable on a dark surface. Token: --ring-neutral." },
+      { "name": "backdrop", "value": "rgba(4, 9, 20, 0.62)", "purpose": "Dimming layer behind the drawer, paired with 2px blur. Token: --backdrop." }
+    ],
+    "motion": [
+      { "name": "dur-fast", "value": "120ms", "purpose": "Hover, colour and border transitions." },
+      { "name": "dur-base", "value": "180ms", "purpose": "Progress width, backdrop fade." },
+      { "name": "dur-slow", "value": "260ms", "purpose": "Drawer entry, donut stroke." },
+      { "name": "ease-out", "value": "cubic-bezier(0.25, 1, 0.5, 1)", "purpose": "Default easing for every state change." },
+      { "name": "ease-out-expo", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Drawer and other large-surface reveals." },
+      { "name": "reduced-motion", "value": "@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }", "purpose": "Mandatory alternative for every animation." }
+    ],
+    "breakpoints": [
+      { "name": "stack", "value": "1100px", "purpose": "Dashboard columns collapse to one column; summary metadata wraps left." },
+      { "name": "tablet", "value": "860px", "purpose": "Tab rail tightens; toolbar divider hides; findings grid drops Line, Confidence and OWASP columns and lets titles wrap." },
+      { "name": "phone", "value": "680px", "purpose": "Gutter shrinks, touch targets grow to 40px, drawer goes full width." },
+      { "name": "compact", "value": "520px", "purpose": "Summary gaps tighten; footer stacks." },
+      { "name": "page-max", "value": "1680px", "purpose": "The shell stops growing and centres." }
+    ],
+    "severitySlots": {
+      "description": "Severity is a slot, not a per-component colour. Tag any element with sev-Critical | sev-High | sev-Medium | sev-Low and the parts that read --sev / --sev-text / --sev-tint / --sev-line pick up the level. Chips, dots, category meters, the donut, coverage cards and the risk count all consume the same four variables.",
+      "css": ".sev-Critical { --sev: var(--sev-critical); --sev-text: var(--sev-critical-text); --sev-tint: var(--sev-critical-tint); --sev-line: var(--sev-critical-line); }"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single lit action on a screen — Run OWASP Scan, Load sample. Never more than one per view.",
+      "html": "<button class=\"ds-btn-primary\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 4.5 19 12 7 19.5Z\"/></svg>Run OWASP Scan</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; background: linear-gradient(180deg, var(--accent, #45c8f5) 0%, var(--accent-strong, #1aa2d8) 100%); border: 1px solid color-mix(in srgb, var(--accent, #45c8f5) 60%, #0b1220); border-radius: var(--radius-sm, 6px); color: var(--ink-on-accent, #04141f); font: 600 0.9375rem/1.2 var(--font-sans, Inter, system-ui, sans-serif); padding: 0.5rem 1.35rem; min-height: 38px; cursor: pointer; box-shadow: 0 1px 2px rgba(3, 8, 18, 0.5); transition: background 120ms cubic-bezier(0.25, 1, 0.5, 1), border-color 120ms cubic-bezier(0.25, 1, 0.5, 1), box-shadow 120ms cubic-bezier(0.25, 1, 0.5, 1), transform 120ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-btn-primary:hover { background: linear-gradient(180deg, var(--accent-bright, #63d4fa) 0%, var(--accent, #45c8f5) 100%); border-color: var(--accent, #45c8f5); box-shadow: 0 6px 20px -8px rgba(69, 200, 245, 0.55); } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent-hover, #7dd8f7); outline-offset: 2px; } .ds-btn-primary:disabled { opacity: 0.5; box-shadow: none; cursor: not-allowed; } .ds-icon { width: 15px; height: 15px; flex: none; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Default control: Browse…, Re-run, any action that is not the one lit action.",
+      "html": "<button class=\"ds-btn-secondary\">Browse…</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 0.45rem; background: var(--surface-2, #17233a); color: var(--ink, #e9eff9); border: 1px solid var(--border, #223148); border-radius: var(--radius-sm, 6px); padding: 0.45rem 0.95rem; min-height: 34px; font: 550 0.875rem/1.2 var(--font-sans, Inter, system-ui, sans-serif); cursor: pointer; box-shadow: 0 1px 2px rgba(3, 8, 18, 0.5); transition: background 120ms cubic-bezier(0.25, 1, 0.5, 1), border-color 120ms cubic-bezier(0.25, 1, 0.5, 1), transform 120ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-btn-secondary:hover { background: var(--surface-hover, #1d2c46); border-color: var(--border-strong, #33496a); } .ds-btn-secondary:active { transform: translateY(1px); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--accent-hover, #7dd8f7); outline-offset: 2px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Reversible, low-commitment choices. Transparent at rest; the cyan tint only arrives on hover.",
+      "html": "<button class=\"ds-btn-ghost\">Browse a directory…</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; gap: 0.45rem; background: transparent; color: var(--ink-secondary, #b8c6dd); border: 1px solid transparent; border-radius: var(--radius-sm, 6px); padding: 0.45rem 0.95rem; min-height: 34px; font: 550 0.875rem/1.2 var(--font-sans, Inter, system-ui, sans-serif); cursor: pointer; transition: background 120ms cubic-bezier(0.25, 1, 0.5, 1), color 120ms cubic-bezier(0.25, 1, 0.5, 1), border-color 120ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-btn-ghost:hover { background: var(--accent-soft, rgba(69,200,245,.14)); color: var(--ink, #e9eff9); border-color: var(--accent-line, rgba(69,200,245,.38)); } .ds-btn-ghost:focus-visible { outline: 2px solid var(--accent-hover, #7dd8f7); outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Field / Select",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Recessed well with a cyan focus halo. Selects replace the native arrow with two 5px CSS triangles.",
+      "html": "<div class=\"ds-field-wrap\"><input class=\"ds-input\" placeholder=\"Filter by file, rule, CWE, text…\" aria-label=\"Filter findings\" /><select class=\"ds-input ds-select\" aria-label=\"Severity\"><option>All severities</option><option>Critical</option></select></div>",
+      "css": ".ds-field-wrap { display: flex; gap: 0.5rem; flex-wrap: wrap; } .ds-input { background: var(--surface-3, #0d1626); color: var(--ink, #e9eff9); border: 1px solid var(--border, #223148); border-radius: var(--radius-sm, 6px); padding: 0.45rem 0.65rem; font: 400 0.875rem/1.4 var(--font-sans, Inter, system-ui, sans-serif); min-height: 34px; transition: border-color 120ms cubic-bezier(0.25, 1, 0.5, 1), box-shadow 120ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-input::placeholder { color: var(--ink-muted, #8ba0c0); opacity: 1; } .ds-input:hover:not(:disabled) { border-color: var(--border-strong, #33496a); } .ds-input:focus { outline: none; border-color: var(--accent, #45c8f5); box-shadow: 0 0 0 3px var(--accent-soft, rgba(69,200,245,.14)); } .ds-select { appearance: none; padding-right: 1.75rem; background-image: linear-gradient(45deg, transparent 50%, var(--ink-muted, #8ba0c0) 50%), linear-gradient(135deg, var(--ink-muted, #8ba0c0) 50%, transparent 50%); background-position: right 0.85rem center, right 0.6rem center; background-size: 5px 5px, 5px 5px; background-repeat: no-repeat; }"
+    },
+    {
+      "name": "Severity Chip",
+      "kind": "chip",
+      "refersTo": "chip-critical",
+      "description": "The level spelled out, tinted by the sev-* slot. The word is mandatory; colour is reinforcement only.",
+      "html": "<span class=\"ds-chip sev-Critical\">Critical</span> <span class=\"ds-chip sev-High\">High</span> <span class=\"ds-chip sev-Medium\">Medium</span> <span class=\"ds-chip sev-Low\">Low</span>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 0.35rem; border-radius: var(--radius-pill, 999px); padding: 0.12rem 0.6rem; font: 600 0.75rem/1.5 var(--font-sans, Inter, system-ui, sans-serif); white-space: nowrap; border: 1px solid; } .ds-chip.sev-Critical { background: var(--sev-critical-tint, #38101a); border-color: var(--sev-critical-line, #6d2130); color: var(--sev-critical-text, #ff9ba1); } .ds-chip.sev-High { background: var(--sev-high-tint, #381d0d); border-color: var(--sev-high-line, #6d3c1c); color: var(--sev-high-text, #ffb57e); } .ds-chip.sev-Medium { background: var(--sev-medium-tint, #322711); border-color: var(--sev-medium-line, #5f4d1f); color: var(--sev-medium-text, #f5d67f); } .ds-chip.sev-Low { background: var(--sev-low-tint, #12233a); border-color: var(--sev-low-line, #2a4a70); color: var(--sev-low-text, #a9c8ef); }"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "The only container in the system. A slab with a labelled hairline rule, never nested inside another panel.",
+      "html": "<section class=\"ds-panel\"><h3 class=\"ds-panel-title\">Top 10 Coverage</h3><p class=\"ds-panel-body\">Every category below has dedicated rules, whether or not the scan finds anything.</p></section>",
+      "css": ".ds-panel { background: linear-gradient(180deg, var(--surface-2, #17233a) 0%, var(--surface-1, #111b2c) 100%); border: 1px solid var(--border, #223148); border-radius: var(--radius-md, 10px); padding: 1rem 1.5rem; box-shadow: 0 1px 2px rgba(3, 8, 18, 0.5), inset 0 1px 0 rgba(190, 215, 245, 0.05); color: var(--ink, #e9eff9); } .ds-panel-title { display: flex; align-items: baseline; gap: 0.5rem; margin: 0 0 0.75rem; font: 650 0.8125rem/1.5 var(--font-sans, Inter, system-ui, sans-serif); letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink, #e9eff9); } .ds-panel-title::after { content: \"\"; flex: 1; height: 1px; background: var(--border, #223148); } .ds-panel-body { margin: 0; font: 400 0.875rem/1.5 var(--font-sans, Inter, system-ui, sans-serif); color: var(--ink-secondary, #b8c6dd); }"
+    },
+    {
+      "name": "Result Tabs",
+      "kind": "nav",
+      "refersTo": "panel",
+      "description": "Roving-tab-index tablist; each tab carries a tabular count so data state is legible without opening it.",
+      "html": "<nav class=\"ds-tabs\" role=\"tablist\" aria-label=\"Scan results\"><button role=\"tab\" aria-selected=\"true\" class=\"ds-tab ds-tab-active\">Dashboard<span class=\"ds-tab-count\">213</span></button><button role=\"tab\" aria-selected=\"false\" class=\"ds-tab\">Findings<span class=\"ds-tab-count\">213</span></button><button role=\"tab\" aria-selected=\"false\" class=\"ds-tab\">Top-10 Coverage<span class=\"ds-tab-count\">10/10</span></button></nav>",
+      "css": ".ds-tabs { display: flex; gap: 0.25rem; padding: 0 0.5rem; border-bottom: 1px solid var(--border, #223148); } .ds-tab { position: relative; background: none; border: none; color: var(--ink-muted, #8ba0c0); font: 550 0.9375rem/1.2 var(--font-sans, Inter, system-ui, sans-serif); padding: 0.6rem 0.9rem 0.65rem; cursor: pointer; white-space: nowrap; border-radius: var(--radius-sm, 6px) var(--radius-sm, 6px) 0 0; transition: color 120ms cubic-bezier(0.25, 1, 0.5, 1), background 120ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-tab:hover { color: var(--ink, #e9eff9); background: var(--surface-1, #111b2c); } .ds-tab:focus-visible { outline: 2px solid var(--accent-hover, #7dd8f7); outline-offset: 2px; } .ds-tab-active { color: var(--ink, #e9eff9); } .ds-tab-active::after { content: \"\"; position: absolute; left: 0.7rem; right: 0.7rem; bottom: -1px; height: 2px; border-radius: 999px; background: var(--accent, #45c8f5); } .ds-tab-count { color: var(--ink-muted, #8ba0c0); margin-left: 0.35rem; font-variant-numeric: tabular-nums; } .ds-tab-active .ds-tab-count { color: var(--accent, #45c8f5); }"
+    },
+    {
+      "name": "Summary Instrument Strip",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "Replaces the hero-metric card row: total, four severity readings, effort metadata, one slab.",
+      "html": "<div class=\"ds-summary\"><div class=\"ds-summary-total\"><span class=\"ds-summary-count\">213</span><span class=\"ds-summary-unit\">findings</span></div><ul class=\"ds-summary-sev\"><li class=\"ds-sev-item sev-Critical\"><span class=\"ds-sev-dot\" aria-hidden=\"true\"></span>Critical<b>62</b></li><li class=\"ds-sev-item sev-High\"><span class=\"ds-sev-dot\" aria-hidden=\"true\"></span>High<b>95</b></li><li class=\"ds-sev-item sev-Medium\"><span class=\"ds-sev-dot\" aria-hidden=\"true\"></span>Medium<b>53</b></li><li class=\"ds-sev-item sev-Low\"><span class=\"ds-sev-dot\" aria-hidden=\"true\"></span>Low<b>3</b></li></ul><div class=\"ds-summary-meta\"><strong>15</strong> files in 0.0s</div></div>",
+      "css": ".ds-summary { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; padding: 1rem 1.5rem; background: linear-gradient(180deg, var(--surface-2, #17233a) 0%, var(--surface-1, #111b2c) 100%); border: 1px solid var(--border, #223148); border-radius: var(--radius-md, 10px); box-shadow: 0 1px 2px rgba(3, 8, 18, 0.5), inset 0 1px 0 rgba(190, 215, 245, 0.05); } .ds-summary-total { display: flex; align-items: baseline; gap: 0.5rem; } .ds-summary-count { font: 700 1.875rem/1 var(--font-sans, Inter, system-ui, sans-serif); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: var(--ink, #e9eff9); } .ds-summary-unit { font: 400 0.8125rem/1.5 var(--font-sans, Inter, system-ui, sans-serif); letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-muted, #8ba0c0); } .ds-summary-sev { display: flex; gap: 1rem; list-style: none; margin: 0; padding: 0; } .ds-sev-item { display: flex; align-items: center; gap: 0.45rem; font: 400 0.875rem/1.5 var(--font-sans, Inter, system-ui, sans-serif); color: var(--ink-secondary, #b8c6dd); } .ds-sev-item b { color: var(--sev-text, var(--ink, #e9eff9)); font-weight: 650; font-variant-numeric: tabular-nums; } .ds-sev-dot { width: 9px; height: 9px; border-radius: 50%; flex: none; background: var(--sev, #8ba0c0); box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.04); } .sev-Critical { --sev: var(--sev-critical, #ef4a52); --sev-text: var(--sev-critical-text, #ff9ba1); } .sev-High { --sev: var(--sev-high, #f97a2a); --sev-text: var(--sev-high-text, #ffb57e); } .sev-Medium { --sev: var(--sev-medium, #e3b341); --sev-text: var(--sev-medium-text, #f5d67f); } .sev-Low { --sev: var(--sev-low, #5b8fd0); --sev-text: var(--sev-low-text, #a9c8ef); } .ds-summary-meta { margin-left: auto; font: 400 0.8125rem/1.5 var(--font-sans, Inter, system-ui, sans-serif); color: var(--ink-muted, #8ba0c0); } .ds-summary-meta strong { color: var(--ink-secondary, #b8c6dd); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Coverage Card",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "One of ten OWASP categories. Status reads from tint + full border + spelled-out severity — never a coloured side stripe.",
+      "html": "<div class=\"ds-coverage ds-coverage-hit sev-Critical\"><div class=\"ds-coverage-head\"><span class=\"ds-cat-id\">A01</span><strong>Broken Access Control</strong><span class=\"ds-coverage-count\">37</span></div><ul class=\"ds-coverage-tally\"><li class=\"ds-sev-item sev-Critical\"><span class=\"ds-sev-dot\" aria-hidden=\"true\"></span>Critical<b>18</b></li><li class=\"ds-sev-item sev-High\"><span class=\"ds-sev-dot\" aria-hidden=\"true\"></span>High<b>19</b></li></ul></div>",
+      "css": ".ds-coverage { background: var(--surface-2, #17233a); border: 1px solid var(--border, #223148); border-radius: var(--radius-md, 10px); padding: 0.75rem 1rem; transition: border-color 120ms cubic-bezier(0.25, 1, 0.5, 1), transform 120ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-coverage:hover { border-color: var(--border-strong, #33496a); transform: translateY(-1px); } .ds-coverage-hit { background: linear-gradient(180deg, var(--sev-tint, #38101a) 0%, var(--surface-2, #17233a) 100%); border-color: var(--sev-line, #6d2130); } .sev-Critical { --sev: var(--sev-critical, #ef4a52); --sev-tint: var(--sev-critical-tint, #38101a); --sev-line: var(--sev-critical-line, #6d2130); --sev-text: var(--sev-critical-text, #ff9ba1); } .sev-High { --sev: var(--sev-high, #f97a2a); --sev-text: var(--sev-high-text, #ffb57e); } .ds-coverage-head { display: flex; align-items: flex-start; gap: 0.5rem; color: var(--ink, #e9eff9); } .ds-coverage-head strong { font: 600 0.875rem/1.4 var(--font-sans, Inter, system-ui, sans-serif); min-width: 0; text-wrap: balance; } .ds-cat-id { font: 400 0.8125rem/1.45 var(--font-mono, Cascadia Mono, Consolas, monospace); color: var(--sev-text, var(--ink-secondary, #b8c6dd)); } .ds-coverage-count { margin-left: auto; font: 700 0.875rem/1.5 var(--font-sans, Inter, system-ui, sans-serif); font-variant-numeric: tabular-nums; color: var(--sev-text, var(--ink-secondary, #b8c6dd)); } .ds-coverage-tally { display: flex; gap: 1rem; flex-wrap: wrap; list-style: none; margin: 0.75rem 0 0; padding: 0; } .ds-sev-item { display: flex; align-items: center; gap: 0.45rem; font: 400 0.875rem/1.5 var(--font-sans, Inter, system-ui, sans-serif); color: var(--ink-secondary, #b8c6dd); } .ds-sev-item b { color: var(--sev-text, var(--ink, #e9eff9)); font-weight: 650; font-variant-numeric: tabular-nums; } .ds-sev-dot { width: 9px; height: 9px; border-radius: 50%; flex: none; background: var(--sev, #8ba0c0); }"
+    },
+    {
+      "name": "Status Banner",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "Tool-level state (browser notice, error, cancelled scan): full border plus tint plus icon plus words.",
+      "html": "<div class=\"ds-banner ds-banner-error\"><svg class=\"ds-banner-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 9v4M12 17h.01M10.3 4.2 2.6 18a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0Z\"/></svg><span>Sample directory not found at samples/vulnerable-app</span></div>",
+      "css": ".ds-banner { display: flex; align-items: flex-start; gap: 0.6rem; padding: 0.65rem 0.9rem; border-radius: var(--radius-sm, 6px); font: 400 0.875rem/1.5 var(--font-sans, Inter, system-ui, sans-serif); border: 1px solid transparent; } .ds-banner-icon { width: 16px; height: 16px; flex: none; margin-top: 1px; } .ds-banner-error { background: var(--danger-soft, rgba(242,86,93,.12)); border-color: color-mix(in srgb, var(--danger, #f2565d) 45%, transparent); color: var(--ink-on-error, #ffc4c7); } .ds-banner-warn { background: var(--warn-soft, rgba(227,179,65,.12)); border-color: color-mix(in srgb, var(--warn, #e3b341) 45%, transparent); color: var(--ink-on-warn, #f7df9e); } .ds-banner-info { background: var(--info-soft, rgba(69,200,245,.1)); border-color: color-mix(in srgb, var(--info, #45c8f5) 38%, transparent); color: var(--ink-on-info, #b8e6fb); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Bench Instrument",
+    "overview": "This is a measuring instrument on a workbench in a dim room. It is not a dashboard, not a report cover, not a security poster. Every surface exists to hold a measurement — a finding — in a way a sceptical reviewer can verify in seconds: file, line, snippet, rule id, CWE, confidence. The dark slate palette is the ambient condition of the work: the scanner runs alongside an IDE and a terminal, for hours, on a screen covered in code, and low luminance leaves the four severity colours as the only saturated signals on screen — which is precisely why they mean something. Density is the product. A reviewer triages hundreds of rows, so structure comes from alignment, a fixed type ramp and hairline seams rather than from stacked cards. Colour is rationed by role: cyan means interactive, green means verified or remediated, red means the tool failed, and the severity ramp means a finding — nothing else, ever.",
+    "keyCharacteristics": [
+      "Tonal layering carries depth; shadows are reserved for genuinely floating layers.",
+      "One cyan. Interaction, selection and focus share a single hue so \"clickable\" is never ambiguous.",
+      "Severity is a slot, not a per-component colour: one definition feeds chips, dots, meters, donut, coverage cards and drawer.",
+      "Severity is always spelled out as text. Colour is reinforcement, never the only signal.",
+      "A fixed rem type ramp on a 16px root; no fluid display type, no clamp theatre.",
+      "Monospace is evidence: rule ids, CWEs, paths, snippets, and every number that gets compared."
+    ],
+    "rules": [
+      { "name": "The One Voice Rule", "body": "Cyan is the only interaction colour. If it is cyan and not a finding, it is clickable, selected or focused — nothing else may borrow it.", "section": "colors" },
+      { "name": "The Severity Is Not Decoration Rule", "body": "The four meter colours appear only where a finding's level is being stated. They never dress a heading, a button, an icon or a panel border. An all-red dashboard is a failure of this rule.", "section": "colors" },
+      { "name": "The Ink Matches Its Ground Rule", "body": "Text on a tinted status surface is a lighter shade of that surface's own hue, never the neutral ink ramp and never gray, which washes out.", "section": "colors" },
+      { "name": "The Fixed Ramp Rule", "body": "Type is a seven-step rem ramp on a 16px root (12 / 13 / 14 / 15 / 17 / 22 / 30px). No clamp(), no viewport-linked display sizes.", "section": "typography" },
+      { "name": "The Identifier Stays Whole Rule", "body": "Rule ids, CWEs and dependency coordinates must not break mid-token at desktop widths. Below 860px the rule relaxes to overflow-wrap: anywhere on titles only, because a horizontal scrollbar is worse than a wrapped package name.", "section": "typography" },
+      { "name": "The Numbers Are Monospaced Rule", "body": "Every figure a reviewer compares uses tabular numerals. Ragged digits in a summary strip read as estimates.", "section": "typography" },
+      { "name": "The Tonal-By-Default Rule", "body": "Surfaces are flat at rest. Depth comes from the ramp and a hairline; a shadow appears only for a floating layer or a state change. If a panel needs a shadow to look separated, the border or the surface step is wrong.", "section": "elevation" },
+      { "name": "The Backdrop Is Dimming, Not Glass Rule", "body": "backdrop-filter appears exactly twice: the sticky app header and the drawer backdrop. Glassmorphism as a card style is prohibited.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep severity as text. Every severity signal pairs a word with its colour or dot.",
+      "Do route every severity appearance through the .sev-* slot variables. Hex values live in :root and nowhere else — a component with a hard-coded severity colour is a bug.",
+      "Do use cyan for interaction only: primary action, active tab, focus ring, sort-active, links, progress.",
+      "Do separate surfaces with the surface ramp plus a 1px slate-seam border; reserve shadows for the drawer, the sticky header and control hover.",
+      "Do set numbers in tabular figures — counts, line numbers, durations, percentages.",
+      "Do keep evidence monospaced: rule id, CWE, path, snippet, filename-in-progress.",
+      "Do put the reason next to a disabled control — a visible hint plus aria-describedby, as the Run button does.",
+      "Do honour prefers-reduced-motion, prefers-contrast: more, and forced-colors: active.",
+      "Do keep body text at or above 4.5:1 and large text at 3:1 against its own background.",
+      "Do use the 4px spacing rhythm and the fluid gutter rather than one-off margins.",
+      "Do let long identifiers wrap below 860px rather than pushing the grid into horizontal scroll."
+    ],
+    "donts": [
+      "Don't build a generic SaaS analytics dashboard: no hero-metric card row, no nested cards, no gradient-filled stat tiles.",
+      "Don't do hacker-terminal cosplay: no phosphor green, no glitch or stencil type, no scanlines, no uppercase SECURITY theatre.",
+      "Don't do scare-tool styling: no all-red dashboard, no alarm icons, no severity used as decoration.",
+      "Don't produce confidence theatre: no aggregate safety score, no grade, no letter badge.",
+      "Don't do redacted security-report aesthetics: nothing is hidden behind a log-in-to-see-evidence wall.",
+      "Don't use a coloured side stripe (border-left/border-right greater than 1px) on cards, callouts, alerts or list items.",
+      "Don't use gradient text or background-clip: text with a gradient, anywhere.",
+      "Don't make glassmorphism a card style.",
+      "Don't put a tiny uppercase tracked eyebrow above every section.",
+      "Don't stack identical cards as a substitute for structure.",
+      "Don't animate layout properties, use bounce or elastic easing, or exceed 260ms.",
+      "Don't rely on title as the only explanation of a state.",
+      "Don't introduce a second accent hue for variety. One cyan, four severity meters, green for verified, red for tool-failure."
+    ]
+  }
+}

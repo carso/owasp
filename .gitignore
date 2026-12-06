@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-cli/
+dist-electron/
+dist-web/
+release/
+scan-reports/
+*.log
+.DS_Store
+.aisf/
+# Browser screenshots captured during design verification (keep .impeccable/design.json).
+.impeccable/shots/

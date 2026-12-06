@@ -1,0 +1,41 @@
+{
+  "name": "owasp-top10-scanner",
+  "version": "1.0.0",
+  "description": "OWASP Top 10 (2025) static security scanner - Electron desktop tool",
+  "main": "dist-electron/main/index.js",
+  "author": "Carso Leong",
+  "license": "Apache-2.0",
+  "private": true,
+  "scripts": {
+    "dev": "electron-vite dev",
+    "dev:web": "vite --config vite.config.web.ts",
+    "build": "electron-vite build",
+    "build:web": "vite build --config vite.config.web.ts",
+    "preview": "electron-vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "dist": "electron-vite build && electron-builder --win",
+    "cli:build": "esbuild src/cli.ts --bundle --platform=node --format=cjs --target=node20 --outfile=dist-cli/cli.js",
+    "docker:build": "docker build -t owasp-top10-scanner:local .",
+    "docker:run": "docker run --rm -v %CD:/scan owasp-top10-scanner:local",
+    "docker:scan": "docker run --rm -v %CD:/scan -v %CD%\\scan-reports:/reports owasp-top10-scanner:local --out /reports"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "electron-vite": "^2.3.0",
+    "esbuild": "^0.21.5",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.8",
+    "vitest": "^2.1.9"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

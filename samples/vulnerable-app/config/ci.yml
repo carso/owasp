@@ -1,0 +1,18 @@
+# Intentionally unsafe CI pipeline - A03/A08 integrity fixtures for scanner verification.
+name: build-and-deploy
+on:
+  pull_request_target:
+    types: [opened, synchronize]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    container:
+      image: node:latest
+    steps:
+      - uses: actions/checkout@main
+      - uses: some-random-contributor/deploy-action@master
+      - run: echo "deploying ${GITHUB_TOKEN}"
